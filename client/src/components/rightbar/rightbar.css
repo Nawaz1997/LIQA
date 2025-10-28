@@ -1,0 +1,53 @@
+.rightbar {
+  flex: 2.5;
+  background: #111827;
+  padding: 1rem;
+  border-left: 1px solid #1f2937;
+  height: calc(100vh - 60px);
+  overflow-y: auto;
+  position: sticky;
+  top: 60px;
+}
+
+.rightbar::-webkit-scrollbar {
+  width: 0px;
+}
+
+.rightbar h4 {
+  color: white;
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.plus-icon-div {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #1f2937;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 20px;
+}
+
+.create-group-chat-div {
+  color: white;
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+.create-group-chat-div:hover {
+  background-color: #283042;
+}
+
+.create-group-chat-div span {
+  font-weight: 600;
+}
+
+.rightbar-plus-icon {
+  font-size: 17px;
+}

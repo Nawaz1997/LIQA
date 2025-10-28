@@ -1,0 +1,150 @@
+.leftbar {
+  flex: 2;
+  height: calc(100vh - 60px);
+  background: #111827;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  position: sticky;
+  top: 60px;
+  border-right: 1px solid #1f2937;
+  overflow-y: auto;
+}
+
+.leftbar::-webkit-scrollbar {
+  width: 5px;
+}
+
+.leftbar::-webkit-scrollbar-track {
+  background: #0e0e0e;
+  border-radius: 10px;
+}
+
+.leftbar::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #10b981, cornflowerblue);
+  border-radius: 10px;
+}
+
+.leftbar::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #0c2cb8, #08ccab);
+}
+
+.user-profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+}
+
+.profile-pic {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: 2px solid white;
+  object-fit: cover;
+}
+
+.user-info h4 {
+  margin: 0;
+}
+
+/* Create post button */
+.create-btn {
+  width: 100%;
+  background: #10b981;
+  color: white;
+  border: none;
+  padding: 0.6rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  margin-top: 10px;
+  transition: background 0.3s;
+}
+
+.create-btn:hover {
+  background: #059669;
+}
+
+.menu {
+  margin-top: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.menu-item {
+  color: #d1d5db;
+  text-decoration: none;
+  padding: 0.6rem 0.8rem;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  transition: all 0.3s;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+.menu-item:hover {
+  /* transform: translateX(6px); */
+  background: #1f2937;
+  color: #10b981;
+}
+
+.menu-item-text {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.see-more-btn {
+  background-color: #1f2937;
+  color: cornflowerblue;
+  border: none;
+  padding: 10px;
+  width: 100%;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 10px;
+  border: 2px solid cornflowerblue;
+  border-radius: 10px;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+
+.see-more-btn:hover {
+  background-color: cornflowerblue;
+  color: white;
+}
+
+.up-down-icon {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+.logout-btn {
+  background: transparent;
+  color: #f87171;
+  border: 2px solid #f87171;
+  padding: 0.5rem;
+  border-radius: 10px;
+  cursor: pointer;
+  width: 100%;
+  font-weight: 600;
+  margin-top: 95px;
+  transition: all 0.3s;
+}
+
+.logout-btn:hover {
+  background: #f87171;
+  color: white;
+}
